@@ -1,0 +1,451 @@
+﻿city,year,mode,persons_killed
+Agra,2024,Auto rickshaws,31
+Agra,2024,Bicycles,47
+Agra,2024,Buses,41
+Agra,2024,"Cars, taxis, vans and LMVs",121
+Agra,2024,"Other NMT, including e-rickshaws",36
+Agra,2024,Others,54
+Agra,2024,Pedestrians,59
+Agra,2024,Trucks/lorries,64
+Agra,2024,Two-wheelers,133
+Ahmedabad,2024,Auto rickshaws,12
+Ahmedabad,2024,Bicycles,25
+Ahmedabad,2024,Buses,1
+Ahmedabad,2024,"Cars, taxis, vans and LMVs",20
+Ahmedabad,2024,"Other NMT, including e-rickshaws",0
+Ahmedabad,2024,Others,0
+Ahmedabad,2024,Pedestrians,180
+Ahmedabad,2024,Trucks/lorries,1
+Ahmedabad,2024,Two-wheelers,171
+Allahabad (Prayagraj),2024,Auto rickshaws,84
+Allahabad (Prayagraj),2024,Bicycles,48
+Allahabad (Prayagraj),2024,Buses,35
+Allahabad (Prayagraj),2024,"Cars, taxis, vans and LMVs",105
+Allahabad (Prayagraj),2024,"Other NMT, including e-rickshaws",39
+Allahabad (Prayagraj),2024,Others,26
+Allahabad (Prayagraj),2024,Pedestrians,30
+Allahabad (Prayagraj),2024,Trucks/lorries,31
+Allahabad (Prayagraj),2024,Two-wheelers,149
+Amritsar,2024,Auto rickshaws,2
+Amritsar,2024,Bicycles,5
+Amritsar,2024,Buses,1
+Amritsar,2024,"Cars, taxis, vans and LMVs",3
+Amritsar,2024,"Other NMT, including e-rickshaws",1
+Amritsar,2024,Others,2
+Amritsar,2024,Pedestrians,20
+Amritsar,2024,Trucks/lorries,4
+Amritsar,2024,Two-wheelers,40
+Asansol Durgapur,2024,Auto rickshaws,0
+Asansol Durgapur,2024,Bicycles,16
+Asansol Durgapur,2024,Buses,1
+Asansol Durgapur,2024,"Cars, taxis, vans and LMVs",17
+Asansol Durgapur,2024,"Other NMT, including e-rickshaws",5
+Asansol Durgapur,2024,Others,21
+Asansol Durgapur,2024,Pedestrians,106
+Asansol Durgapur,2024,Trucks/lorries,14
+Asansol Durgapur,2024,Two-wheelers,125
+Aurangabad,2024,Auto rickshaws,6
+Aurangabad,2024,Bicycles,0
+Aurangabad,2024,Buses,0
+Aurangabad,2024,"Cars, taxis, vans and LMVs",15
+Aurangabad,2024,"Other NMT, including e-rickshaws",0
+Aurangabad,2024,Others,0
+Aurangabad,2024,Pedestrians,54
+Aurangabad,2024,Trucks/lorries,8
+Aurangabad,2024,Two-wheelers,105
+Bengaluru,2024,Auto rickshaws,22
+Bengaluru,2024,Bicycles,13
+Bengaluru,2024,Buses,4
+Bengaluru,2024,"Cars, taxis, vans and LMVs",41
+Bengaluru,2024,"Other NMT, including e-rickshaws",0
+Bengaluru,2024,Others,81
+Bengaluru,2024,Pedestrians,246
+Bengaluru,2024,Trucks/lorries,20
+Bengaluru,2024,Two-wheelers,467
+Bhopal,2024,Auto rickshaws,6
+Bhopal,2024,Bicycles,0
+Bhopal,2024,Buses,2
+Bhopal,2024,"Cars, taxis, vans and LMVs",26
+Bhopal,2024,"Other NMT, including e-rickshaws",0
+Bhopal,2024,Others,6
+Bhopal,2024,Pedestrians,58
+Bhopal,2024,Trucks/lorries,3
+Bhopal,2024,Two-wheelers,134
+Chandigarh,2024,Auto rickshaws,4
+Chandigarh,2024,Bicycles,8
+Chandigarh,2024,Buses,0
+Chandigarh,2024,"Cars, taxis, vans and LMVs",2
+Chandigarh,2024,"Other NMT, including e-rickshaws",4
+Chandigarh,2024,Others,0
+Chandigarh,2024,Pedestrians,28
+Chandigarh,2024,Trucks/lorries,0
+Chandigarh,2024,Two-wheelers,29
+Chennai,2024,Auto rickshaws,23
+Chennai,2024,Bicycles,12
+Chennai,2024,Buses,13
+Chennai,2024,"Cars, taxis, vans and LMVs",11
+Chennai,2024,"Other NMT, including e-rickshaws",0
+Chennai,2024,Others,0
+Chennai,2024,Pedestrians,186
+Chennai,2024,Trucks/lorries,0
+Chennai,2024,Two-wheelers,297
+Coimbatore,2024,Auto rickshaws,4
+Coimbatore,2024,Bicycles,3
+Coimbatore,2024,Buses,2
+Coimbatore,2024,"Cars, taxis, vans and LMVs",2
+Coimbatore,2024,"Other NMT, including e-rickshaws",0
+Coimbatore,2024,Others,1
+Coimbatore,2024,Pedestrians,103
+Coimbatore,2024,Trucks/lorries,0
+Coimbatore,2024,Two-wheelers,181
+Delhi,2024,Auto rickshaws,39
+Delhi,2024,Bicycles,53
+Delhi,2024,Buses,4
+Delhi,2024,"Cars, taxis, vans and LMVs",71
+Delhi,2024,"Other NMT, including e-rickshaws",31
+Delhi,2024,Others,150
+Delhi,2024,Pedestrians,584
+Delhi,2024,Trucks/lorries,8
+Delhi,2024,Two-wheelers,611
+Dhanbad,2024,Auto rickshaws,0
+Dhanbad,2024,Bicycles,11
+Dhanbad,2024,Buses,4
+Dhanbad,2024,"Cars, taxis, vans and LMVs",32
+Dhanbad,2024,"Other NMT, including e-rickshaws",0
+Dhanbad,2024,Others,0
+Dhanbad,2024,Pedestrians,6
+Dhanbad,2024,Trucks/lorries,9
+Dhanbad,2024,Two-wheelers,149
+Faridabad,2024,Auto rickshaws,6
+Faridabad,2024,Bicycles,9
+Faridabad,2024,Buses,0
+Faridabad,2024,"Cars, taxis, vans and LMVs",10
+Faridabad,2024,"Other NMT, including e-rickshaws",2
+Faridabad,2024,Others,10
+Faridabad,2024,Pedestrians,81
+Faridabad,2024,Trucks/lorries,3
+Faridabad,2024,Two-wheelers,111
+Ghaziabad,2024,Auto rickshaws,31
+Ghaziabad,2024,Bicycles,26
+Ghaziabad,2024,Buses,2
+Ghaziabad,2024,"Cars, taxis, vans and LMVs",47
+Ghaziabad,2024,"Other NMT, including e-rickshaws",24
+Ghaziabad,2024,Others,0
+Ghaziabad,2024,Pedestrians,43
+Ghaziabad,2024,Trucks/lorries,13
+Ghaziabad,2024,Two-wheelers,195
+Gwalior,2024,Auto rickshaws,38
+Gwalior,2024,Bicycles,0
+Gwalior,2024,Buses,7
+Gwalior,2024,"Cars, taxis, vans and LMVs",43
+Gwalior,2024,"Other NMT, including e-rickshaws",0
+Gwalior,2024,Others,48
+Gwalior,2024,Pedestrians,47
+Gwalior,2024,Trucks/lorries,22
+Gwalior,2024,Two-wheelers,146
+Hyderabad,2024,Auto rickshaws,10
+Hyderabad,2024,Bicycles,1
+Hyderabad,2024,Buses,1
+Hyderabad,2024,"Cars, taxis, vans and LMVs",8
+Hyderabad,2024,"Other NMT, including e-rickshaws",1
+Hyderabad,2024,Others,0
+Hyderabad,2024,Pedestrians,117
+Hyderabad,2024,Trucks/lorries,2
+Hyderabad,2024,Two-wheelers,161
+Indore,2024,Auto rickshaws,3
+Indore,2024,Bicycles,5
+Indore,2024,Buses,0
+Indore,2024,"Cars, taxis, vans and LMVs",15
+Indore,2024,"Other NMT, including e-rickshaws",2
+Indore,2024,Others,4
+Indore,2024,Pedestrians,83
+Indore,2024,Trucks/lorries,4
+Indore,2024,Two-wheelers,174
+Jabalpur,2024,Auto rickshaws,19
+Jabalpur,2024,Bicycles,0
+Jabalpur,2024,Buses,4
+Jabalpur,2024,"Cars, taxis, vans and LMVs",176
+Jabalpur,2024,"Other NMT, including e-rickshaws",2
+Jabalpur,2024,Others,0
+Jabalpur,2024,Pedestrians,0
+Jabalpur,2024,Trucks/lorries,42
+Jabalpur,2024,Two-wheelers,346
+Jaipur,2024,Auto rickshaws,8
+Jaipur,2024,Bicycles,13
+Jaipur,2024,Buses,5
+Jaipur,2024,"Cars, taxis, vans and LMVs",129
+Jaipur,2024,"Other NMT, including e-rickshaws",14
+Jaipur,2024,Others,27
+Jaipur,2024,Pedestrians,187
+Jaipur,2024,Trucks/lorries,64
+Jaipur,2024,Two-wheelers,413
+Jamshedpur,2024,Auto rickshaws,13
+Jamshedpur,2024,Bicycles,14
+Jamshedpur,2024,Buses,0
+Jamshedpur,2024,"Cars, taxis, vans and LMVs",38
+Jamshedpur,2024,"Other NMT, including e-rickshaws",18
+Jamshedpur,2024,Others,14
+Jamshedpur,2024,Pedestrians,68
+Jamshedpur,2024,Trucks/lorries,8
+Jamshedpur,2024,Two-wheelers,63
+Jodhpur,2024,Auto rickshaws,4
+Jodhpur,2024,Bicycles,3
+Jodhpur,2024,Buses,2
+Jodhpur,2024,"Cars, taxis, vans and LMVs",26
+Jodhpur,2024,"Other NMT, including e-rickshaws",0
+Jodhpur,2024,Others,27
+Jodhpur,2024,Pedestrians,41
+Jodhpur,2024,Trucks/lorries,6
+Jodhpur,2024,Two-wheelers,124
+Kannur,2024,Auto rickshaws,5
+Kannur,2024,Bicycles,2
+Kannur,2024,Buses,1
+Kannur,2024,"Cars, taxis, vans and LMVs",14
+Kannur,2024,"Other NMT, including e-rickshaws",0
+Kannur,2024,Others,2
+Kannur,2024,Pedestrians,36
+Kannur,2024,Trucks/lorries,1
+Kannur,2024,Two-wheelers,64
+Kanpur,2024,Auto rickshaws,45
+Kanpur,2024,Bicycles,79
+Kanpur,2024,Buses,48
+Kanpur,2024,"Cars, taxis, vans and LMVs",69
+Kanpur,2024,"Other NMT, including e-rickshaws",63
+Kanpur,2024,Others,55
+Kanpur,2024,Pedestrians,29
+Kanpur,2024,Trucks/lorries,98
+Kanpur,2024,Two-wheelers,74
+Kochi,2024,Auto rickshaws,6
+Kochi,2024,Bicycles,8
+Kochi,2024,Buses,3
+Kochi,2024,"Cars, taxis, vans and LMVs",3
+Kochi,2024,"Other NMT, including e-rickshaws",0
+Kochi,2024,Others,6
+Kochi,2024,Pedestrians,48
+Kochi,2024,Trucks/lorries,1
+Kochi,2024,Two-wheelers,97
+Kolkata,2024,Auto rickshaws,2
+Kolkata,2024,Bicycles,20
+Kolkata,2024,Buses,6
+Kolkata,2024,"Cars, taxis, vans and LMVs",4
+Kolkata,2024,"Other NMT, including e-rickshaws",0
+Kolkata,2024,Others,2
+Kolkata,2024,Pedestrians,79
+Kolkata,2024,Trucks/lorries,2
+Kolkata,2024,Two-wheelers,76
+Kollam,2024,Auto rickshaws,6
+Kollam,2024,Bicycles,7
+Kollam,2024,Buses,1
+Kollam,2024,"Cars, taxis, vans and LMVs",4
+Kollam,2024,"Other NMT, including e-rickshaws",0
+Kollam,2024,Others,0
+Kollam,2024,Pedestrians,38
+Kollam,2024,Trucks/lorries,0
+Kollam,2024,Two-wheelers,97
+Kota,2024,Auto rickshaws,3
+Kota,2024,Bicycles,0
+Kota,2024,Buses,1
+Kota,2024,"Cars, taxis, vans and LMVs",5
+Kota,2024,"Other NMT, including e-rickshaws",0
+Kota,2024,Others,7
+Kota,2024,Pedestrians,29
+Kota,2024,Trucks/lorries,2
+Kota,2024,Two-wheelers,70
+Kozhikode,2024,Auto rickshaws,5
+Kozhikode,2024,Bicycles,3
+Kozhikode,2024,Buses,2
+Kozhikode,2024,"Cars, taxis, vans and LMVs",3
+Kozhikode,2024,"Other NMT, including e-rickshaws",0
+Kozhikode,2024,Others,1
+Kozhikode,2024,Pedestrians,45
+Kozhikode,2024,Trucks/lorries,1
+Kozhikode,2024,Two-wheelers,93
+Lucknow,2024,Auto rickshaws,19
+Lucknow,2024,Bicycles,22
+Lucknow,2024,Buses,59
+Lucknow,2024,"Cars, taxis, vans and LMVs",120
+Lucknow,2024,"Other NMT, including e-rickshaws",34
+Lucknow,2024,Others,74
+Lucknow,2024,Pedestrians,49
+Lucknow,2024,Trucks/lorries,55
+Lucknow,2024,Two-wheelers,144
+Ludhiana,2024,Auto rickshaws,3
+Ludhiana,2024,Bicycles,29
+Ludhiana,2024,Buses,3
+Ludhiana,2024,"Cars, taxis, vans and LMVs",18
+Ludhiana,2024,"Other NMT, including e-rickshaws",2
+Ludhiana,2024,Others,9
+Ludhiana,2024,Pedestrians,114
+Ludhiana,2024,Trucks/lorries,9
+Ludhiana,2024,Two-wheelers,188
+Madurai,2024,Auto rickshaws,4
+Madurai,2024,Bicycles,3
+Madurai,2024,Buses,6
+Madurai,2024,"Cars, taxis, vans and LMVs",0
+Madurai,2024,"Other NMT, including e-rickshaws",0
+Madurai,2024,Others,0
+Madurai,2024,Pedestrians,93
+Madurai,2024,Trucks/lorries,1
+Madurai,2024,Two-wheelers,121
+Mallapuram,2024,Auto rickshaws,23
+Mallapuram,2024,Bicycles,2
+Mallapuram,2024,Buses,4
+Mallapuram,2024,"Cars, taxis, vans and LMVs",11
+Mallapuram,2024,"Other NMT, including e-rickshaws",0
+Mallapuram,2024,Others,3
+Mallapuram,2024,Pedestrians,86
+Mallapuram,2024,Trucks/lorries,5
+Mallapuram,2024,Two-wheelers,182
+Meerut,2024,Auto rickshaws,28
+Meerut,2024,Bicycles,11
+Meerut,2024,Buses,9
+Meerut,2024,"Cars, taxis, vans and LMVs",72
+Meerut,2024,"Other NMT, including e-rickshaws",25
+Meerut,2024,Others,63
+Meerut,2024,Pedestrians,10
+Meerut,2024,Trucks/lorries,15
+Meerut,2024,Two-wheelers,157
+Mumbai,2024,Auto rickshaws,8
+Mumbai,2024,Bicycles,5
+Mumbai,2024,Buses,1
+Mumbai,2024,"Cars, taxis, vans and LMVs",9
+Mumbai,2024,"Other NMT, including e-rickshaws",0
+Mumbai,2024,Others,14
+Mumbai,2024,Pedestrians,185
+Mumbai,2024,Trucks/lorries,0
+Mumbai,2024,Two-wheelers,148
+Nagpur,2024,Auto rickshaws,10
+Nagpur,2024,Bicycles,19
+Nagpur,2024,Buses,1
+Nagpur,2024,"Cars, taxis, vans and LMVs",23
+Nagpur,2024,"Other NMT, including e-rickshaws",2
+Nagpur,2024,Others,0
+Nagpur,2024,Pedestrians,104
+Nagpur,2024,Trucks/lorries,3
+Nagpur,2024,Two-wheelers,183
+Nashik,2024,Auto rickshaws,3
+Nashik,2024,Bicycles,2
+Nashik,2024,Buses,0
+Nashik,2024,"Cars, taxis, vans and LMVs",16
+Nashik,2024,"Other NMT, including e-rickshaws",0
+Nashik,2024,Others,1
+Nashik,2024,Pedestrians,63
+Nashik,2024,Trucks/lorries,1
+Nashik,2024,Two-wheelers,111
+Patna,2024,Auto rickshaws,5
+Patna,2024,Bicycles,13
+Patna,2024,Buses,0
+Patna,2024,"Cars, taxis, vans and LMVs",6
+Patna,2024,"Other NMT, including e-rickshaws",0
+Patna,2024,Others,21
+Patna,2024,Pedestrians,106
+Patna,2024,Trucks/lorries,3
+Patna,2024,Two-wheelers,95
+Pune,2024,Auto rickshaws,7
+Pune,2024,Bicycles,9
+Pune,2024,Buses,3
+Pune,2024,"Cars, taxis, vans and LMVs",15
+Pune,2024,"Other NMT, including e-rickshaws",0
+Pune,2024,Others,3
+Pune,2024,Pedestrians,119
+Pune,2024,Trucks/lorries,4
+Pune,2024,Two-wheelers,185
+Raipur,2024,Auto rickshaws,5
+Raipur,2024,Bicycles,18
+Raipur,2024,Buses,1
+Raipur,2024,"Cars, taxis, vans and LMVs",29
+Raipur,2024,"Other NMT, including e-rickshaws",4
+Raipur,2024,Others,9
+Raipur,2024,Pedestrians,94
+Raipur,2024,Trucks/lorries,13
+Raipur,2024,Two-wheelers,421
+Rajkot,2024,Auto rickshaws,9
+Rajkot,2024,Bicycles,3
+Rajkot,2024,Buses,0
+Rajkot,2024,"Cars, taxis, vans and LMVs",6
+Rajkot,2024,"Other NMT, including e-rickshaws",0
+Rajkot,2024,Others,0
+Rajkot,2024,Pedestrians,50
+Rajkot,2024,Trucks/lorries,1
+Rajkot,2024,Two-wheelers,91
+Srinagar,2024,Auto rickshaws,0
+Srinagar,2024,Bicycles,0
+Srinagar,2024,Buses,1
+Srinagar,2024,"Cars, taxis, vans and LMVs",11
+Srinagar,2024,"Other NMT, including e-rickshaws",1
+Srinagar,2024,Others,0
+Srinagar,2024,Pedestrians,26
+Srinagar,2024,Trucks/lorries,1
+Srinagar,2024,Two-wheelers,15
+Surat,2024,Auto rickshaws,15
+Surat,2024,Bicycles,10
+Surat,2024,Buses,0
+Surat,2024,"Cars, taxis, vans and LMVs",7
+Surat,2024,"Other NMT, including e-rickshaws",0
+Surat,2024,Others,0
+Surat,2024,Pedestrians,127
+Surat,2024,Trucks/lorries,9
+Surat,2024,Two-wheelers,146
+Thiruvananthapuram,2024,Auto rickshaws,6
+Thiruvananthapuram,2024,Bicycles,2
+Thiruvananthapuram,2024,Buses,0
+Thiruvananthapuram,2024,"Cars, taxis, vans and LMVs",6
+Thiruvananthapuram,2024,"Other NMT, including e-rickshaws",0
+Thiruvananthapuram,2024,Others,4
+Thiruvananthapuram,2024,Pedestrians,59
+Thiruvananthapuram,2024,Trucks/lorries,0
+Thiruvananthapuram,2024,Two-wheelers,93
+Thrissur,2024,Auto rickshaws,15
+Thrissur,2024,Bicycles,5
+Thrissur,2024,Buses,3
+Thrissur,2024,"Cars, taxis, vans and LMVs",15
+Thrissur,2024,"Other NMT, including e-rickshaws",0
+Thrissur,2024,Others,0
+Thrissur,2024,Pedestrians,67
+Thrissur,2024,Trucks/lorries,1
+Thrissur,2024,Two-wheelers,107
+Tiruchirappalli,2024,Auto rickshaws,4
+Tiruchirappalli,2024,Bicycles,2
+Tiruchirappalli,2024,Buses,6
+Tiruchirappalli,2024,"Cars, taxis, vans and LMVs",6
+Tiruchirappalli,2024,"Other NMT, including e-rickshaws",0
+Tiruchirappalli,2024,Others,0
+Tiruchirappalli,2024,Pedestrians,56
+Tiruchirappalli,2024,Trucks/lorries,0
+Tiruchirappalli,2024,Two-wheelers,90
+Vadodara,2024,Auto rickshaws,9
+Vadodara,2024,Bicycles,9
+Vadodara,2024,Buses,0
+Vadodara,2024,"Cars, taxis, vans and LMVs",10
+Vadodara,2024,"Other NMT, including e-rickshaws",0
+Vadodara,2024,Others,12
+Vadodara,2024,Pedestrians,44
+Vadodara,2024,Trucks/lorries,15
+Vadodara,2024,Two-wheelers,84
+Varanasi,2024,Auto rickshaws,14
+Varanasi,2024,Bicycles,12
+Varanasi,2024,Buses,43
+Varanasi,2024,"Cars, taxis, vans and LMVs",72
+Varanasi,2024,"Other NMT, including e-rickshaws",9
+Varanasi,2024,Others,60
+Varanasi,2024,Pedestrians,14
+Varanasi,2024,Trucks/lorries,42
+Varanasi,2024,Two-wheelers,38
+Vijayawada City,2024,Auto rickshaws,22
+Vijayawada City,2024,Bicycles,10
+Vijayawada City,2024,Buses,0
+Vijayawada City,2024,"Cars, taxis, vans and LMVs",24
+Vijayawada City,2024,"Other NMT, including e-rickshaws",0
+Vijayawada City,2024,Others,12
+Vijayawada City,2024,Pedestrians,114
+Vijayawada City,2024,Trucks/lorries,5
+Vijayawada City,2024,Two-wheelers,243
+Vishakhapatnam,2024,Auto rickshaws,17
+Vishakhapatnam,2024,Bicycles,2
+Vishakhapatnam,2024,Buses,0
+Vishakhapatnam,2024,"Cars, taxis, vans and LMVs",16
+Vishakhapatnam,2024,"Other NMT, including e-rickshaws",10
+Vishakhapatnam,2024,Others,0
+Vishakhapatnam,2024,Pedestrians,117
+Vishakhapatnam,2024,Trucks/lorries,12
+Vishakhapatnam,2024,Two-wheelers,172
